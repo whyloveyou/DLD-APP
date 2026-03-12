@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+<!--        要选择框    选择框，最近500条，2025年，2026年三个选项，默认最近500条-->
+            <!-- 选择框 -->
+<!--            <Spinner-->
+<!--                android:id="@+id/filter_spinner"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_marginHorizontal="10dp"-->
+<!--                android:entries="@array/filter_options"-->
+<!--                android:prompt="@string/filter_prompt" />-->
+
+        <EditText
+            android:id="@+id/desc_name"
+            android:layout_marginHorizontal="10dp"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:hint="输入关键字"
+            android:layout_height="wrap_content"/>
+            <Button
+                android:id="@+id/desc_search"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_weight="2"
+                android:text="开始查询" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/auto_log_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:scrollbars="none" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

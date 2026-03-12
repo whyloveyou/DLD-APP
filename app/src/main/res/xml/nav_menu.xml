@@ -1,0 +1,24 @@
+<!-- menu/bottom_nav_menu.xml -->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mu_last"
+        android:icon="@drawable/last"
+        android:title="@string/last" />
+    <item
+        android:id="@+id/mu_next"
+        android:icon="@drawable/next"
+        android:title="@string/next" />
+    <item
+        android:id="@+id/mu_menu"
+        android:icon="@drawable/menu"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/mu_index"
+        android:icon="@drawable/index"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/mu_setting"
+        android:icon="@drawable/setting"
+        android:title="@string/setting" />
+</menu>

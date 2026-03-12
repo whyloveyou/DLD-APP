@@ -1,0 +1,1087 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/btn_auto_log"
+                android:text="云执行日志" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="三级问鼎监听" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_wd_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/wd_dong"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="东海" />
+
+                    <RadioButton
+                        android:id="@+id/wd_nan"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="南荒" />
+
+                    <RadioButton
+                        android:id="@+id/wd_xi"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="西泽" />
+
+                    <RadioButton
+                        android:id="@+id/wd_bei"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="北寒" />
+
+                    <RadioButton
+                        android:id="@+id/wd_none"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="问鼎助威" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_wdzw"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_wdzw_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="傲龙" />
+                    <RadioButton
+                        android:id="@+id/radio_wdzw_2"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="神阁" />
+                    <RadioButton
+                        android:id="@+id/radio_wdzw_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="报名武林" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_wl_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/wu_lin_computer"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="电脑武林" />
+
+                    <RadioButton
+                        android:id="@+id/wu_lin_phone"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="手机武林" />
+
+                    <RadioButton
+                        android:id="@+id/wu_lin_none"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="侠侣报名" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_xialv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_xialv_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="报名" />
+                    <RadioButton
+                        android:id="@+id/radio_xialv_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="飞升报名" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_fs_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/soar_ranked"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="单排" />
+
+                    <RadioButton
+                        android:id="@+id/soar_normal"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="匹配" />
+
+                    <RadioButton
+                        android:id="@+id/soar_ranked_normal"
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:text="玄铁不足报匹配" />
+
+                    <RadioButton
+                        android:id="@+id/soar_none"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="群侠报名" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_qx_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/swordsman_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="报名" />
+
+                    <RadioButton
+                        android:id="@+id/swordsman_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="武林盟主报名" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_mz_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/leader_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="黄金" />
+
+                    <RadioButton
+                        android:id="@+id/leader_2"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="白银" />
+
+                    <RadioButton
+                        android:id="@+id/leader_3"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="青铜" />
+
+                    <RadioButton
+                        android:id="@+id/leader_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="群雄逐鹿" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_qunxiong"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_qunxiong_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="报名" />
+                    <RadioButton
+                        android:id="@+id/radio_qunxiong_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="每日领奖" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_rewards"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_rewards_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="领奖" />
+                    <RadioButton
+                        android:id="@+id/radio_rewards_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="佣兵派遣" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_paiqian"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_paiqian_3"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="S级" />
+                    <RadioButton
+                        android:id="@+id/radio_paiqian_2"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="A级" />
+                    <RadioButton
+                        android:id="@+id/radio_paiqian_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="B级" />
+                    <RadioButton
+                        android:id="@+id/radio_paiqian_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="侠士客栈" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_inn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_inn_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="领奖" />
+
+                    <RadioButton
+                        android:id="@+id/radio_inn_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="侠客行" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_chivalry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_chivalry_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="领奖" />
+
+                    <RadioButton
+                        android:id="@+id/radio_chivalry_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="侠士派遣" />
+            <EditText
+                android:id="@+id/paiqian_xia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="鉴宝真炎1=太玄经2"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="帮派商会领奖/兑换" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_shang"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_shang_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="开启" />
+
+                    <RadioButton
+                        android:id="@+id/radio_shang_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="交易会所" />
+
+            <EditText
+                android:id="@+id/shangsail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="无字天书=孙子兵法"
+                android:inputType="text" />
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="兑换商店" />
+
+            <EditText
+                android:id="@+id/shangbuy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="泯灭黑炎=破坏暴风"
+                android:inputType="text" />
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="寻仙" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_xunxian"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_xunxian_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="长留山" />
+
+                    <RadioButton
+                        android:id="@+id/radio_xunxian_2"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="蓬莱山" />
+
+                    <RadioButton
+                        android:id="@+id/radio_xunxian_3"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="未名山" />
+
+                    <RadioButton
+                        android:id="@+id/radio_xunxian_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="邪神秘宝监听" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_xs_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/fiend_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="开启" />
+
+                    <RadioButton
+                        android:id="@+id/fiend_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="帮派巡礼" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_pilgrimage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_pilgrimage_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="开启" />
+
+                    <RadioButton
+                        android:id="@+id/radio_pilgrimage_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="周一矿洞" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+                <RadioGroup
+                    android:id="@+id/radio_kuang"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <RadioButton
+                        android:id="@+id/radio_kuang_1"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="执行" />
+                    <RadioButton
+                        android:id="@+id/radio_kuang_0"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="砸金蛋" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+
+                <RadioGroup
+                    android:id="@+id/radio_jin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/radio_jin_yes"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="开启" />
+
+                    <RadioButton
+                        android:id="@+id/radio_jin_no"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="忽略" />
+                </RadioGroup>
+            </HorizontalScrollView>
+
+            <include layout="@layout/divider" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="五点满次数献酒(大佬专属)" />
+
+                <CheckBox
+                    android:id="@+id/libation_all"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/custom_checkbox"
+                    android:button="@drawable/none" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="自动献酒" />
+
+            <EditText
+                android:id="@+id/libation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="王重阳=张无忌"
+                android:inputType="text" />
+
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="登录商店" />
+            <EditText
+                android:id="@+id/exchange_shop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="黄金卷轴"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:textSize="18dp"
+                android:text="自动代玩设置" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="开启代玩" />
+            <RadioGroup
+                android:id="@+id/radio_dw"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radio_dw_yes"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="开启" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_no"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="关闭" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="代玩时间" />
+            <EditText
+                android:id="@+id/dw_sy_open"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="输入时间：17:20，其他时间请看备注"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="空间领奖" />
+            <RadioGroup
+                android:id="@+id/radio_dw_lj"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_lj_yes"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="领奖" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_lj_no"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="梦想之旅" />
+            <RadioGroup
+                android:id="@+id/radio_dw_mxzl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_mxzl_1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="免费机票" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_mxzl_2"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="周四付费" />
+                <RadioButton
+                    android:id="@+id/radio_dw_mxzl_0"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="深渊之潮层数" />
+            <EditText
+                android:id="@+id/dw_sy_ceng"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="输入要打的层数，不打为空或为零"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="深渊兑换次数" />
+            <RadioGroup
+                android:id="@+id/radio_dw_sy_dh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_sy_dh_1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="1次" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_sy_dh_2"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="2次" />
+                <RadioButton
+                    android:id="@+id/radio_dw_sy_dh_0"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="深渊复活" />
+            <RadioGroup
+                android:id="@+id/radio_dw_sy_fh"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_sy_fh_yes"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="复活" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_sy_fh_no"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="不复活" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="猜单双" />
+            <RadioGroup
+                android:id="@+id/radio_dw_cds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_cds_yes"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="是" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_cds_no"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="否" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="画卷迷踪" />
+            <RadioGroup
+                android:id="@+id/radio_dw_hjmz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_hjmz_1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="打免费" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_hjmz_2"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="打付费" />
+                <RadioButton
+                    android:id="@+id/radio_dw_hjmz_0"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="历练" />
+            <EditText
+                android:id="@+id/dw_lilian"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="赵敏=韦小宝，最高阅历输入 999"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="幻境" />
+            <EditText
+                android:id="@+id/dw_huanjing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="鹅王的试炼，打最高层输入 999"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="押镖" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+            <RadioGroup
+                android:id="@+id/radio_dw_yabiao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_yabiao_1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="吕青橙" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_yabiao_2"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="温良恭" />
+                <RadioButton
+                    android:id="@+id/radio_dw_yabiao_3"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="无温召盛" />
+                <RadioButton
+                    android:id="@+id/radio_dw_yabiao_4"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="召盛秋月" />
+                <RadioButton
+                    android:id="@+id/radio_dw_yabiao_0"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="劫镖" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarAlwaysDrawHorizontalTrack="false">
+            <RadioGroup
+                android:id="@+id/radio_dw_jb_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/radio_dw_jb_name_1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="吕青橙" />
+
+                <RadioButton
+                    android:id="@+id/radio_dw_jb_name_2"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="温良恭" />
+                <RadioButton
+                    android:id="@+id/radio_dw_jb_name_3"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="盛秋月" />
+                <RadioButton
+                    android:id="@+id/radio_dw_jb_name_0"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="忽略" />
+            </RadioGroup>
+            </HorizontalScrollView>
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="劫镖最高战力" />
+            <EditText
+                android:id="@+id/dw_jb_power"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入要劫镖的最高战力"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="供奉" />
+            <EditText
+                android:id="@+id/dw_gf"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="eg：还魂丹"
+                android:inputType="text" />
+            <include layout="@layout/divider" />
+
+            <Button
+                android:id="@+id/save"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="保存" />
+
+            <TextView
+                android:id="@+id/vip_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="" />
+            <TextView
+                android:id="@+id/instructions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gary"
+                android:layout_gravity="center"
+                android:text="" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

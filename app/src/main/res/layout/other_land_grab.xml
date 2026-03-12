@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/land_grab_name"
+            android:layout_width="0dp"
+            android:layout_weight="6"
+            android:layout_height="wrap_content"
+            android:text="TextView"/>
+        <TextView
+            android:id="@+id/land_grab_level"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            android:text="TextView"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:padding="5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/land_grab_user_name"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:text="TextView"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/land_grab_user_level"
+            android:layout_width="0dp"
+            android:text="TextView"
+            android:layout_weight="3"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/land_grab_times"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            android:text="TextView"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

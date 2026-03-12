@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">难得学院</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">难得学院欢迎您</string>
+    <string name="search_backpack">请输入背包物品名称</string>
+    <string name="home">首页</string>
+    <string name="dashboard">菜单</string>
+    <string name="setting">设置</string>
+    <string name="info">通知</string>
+    <string name="last">上页</string>
+    <string name="next">下页</string>
+    <string name="activity_setting">设置</string>
+    <string name="fontSize">请选择字体大小</string>
+    <string name="baseInfo_activity">信息查询</string>
+    <string name="backpack_activity">背包查询</string>
+    <string name="cookie_manager">Cookie管理</string>
+    <string name="hijacker_activity">自动劫镖</string>
+    <string name="without_experience">开启不领经验</string>
+    <string name="without_underline">页面禁下划线</string>
+    <string name="game_setting">游戏设置</string>
+    <string name="sys_setting">系统设置</string>
+    <string name="consume_money">防误触扣豆豆/斗币</string>
+    <string name="consume_no_money">不用鹅币购买</string>
+    <string name="consume_qq">QQ群反馈</string>
+    <string name="consume_qq_id">16407659</string>
+    <string name="rewards">领奖</string>
+    <string name="land_grab">抢地盘</string>
+    <string name="btn_jgg_text">查看<br />已开</string>
+    <string name="title_activity_cloud">云执行设置</string>
+    <string name="title_activity_wulin_log">武林日志</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="previous">Previous</string>
+    <string name="filter_prompt">选择筛选条件</string>
+    <string-array name="filter_options">
+        <item>默认</item>
+        <item>2025年</item>
+        <item>2026年</item>
+    </string-array>
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+</resources>

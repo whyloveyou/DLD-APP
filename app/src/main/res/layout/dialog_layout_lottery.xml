@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_background"
+    android:paddingTop="20dp"
+    android:paddingHorizontal="20dp"
+    android:paddingBottom="10dp"
+    android:id="@+id/dialog_layout">
+
+    <LinearLayout
+        android:id="@+id/dialog_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:weightSum="1">
+
+        <TextView
+            android:id="@+id/dialog_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="这是一个很长的消息，它会自动扩展以适应内容。这是另一个例子，说明如何让文本视图自动扩展高度。"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:textColor="@android:color/black"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp">
+
+            <Button
+                android:id="@+id/button_cancel"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="取消"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/gary"
+                android:layout_marginEnd="5dp"
+                android:elevation="2dp"/>
+
+            <Button
+                android:id="@+id/button_confirm"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="确认"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/link"
+                android:elevation="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>
+
+    <!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:layout_width="300dp"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:background="@drawable/dialog_background"-->
+<!--    android:paddingTop="20dp"-->
+<!--    android:paddingHorizontal="20dp"-->
+<!--    android:paddingBottom="10dp"-->
+<!--    android:id="@+id/dialog_layout">-->
+
+<!--    <LinearLayout-->
+<!--        android:id="@+id/dialog_container"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:orientation="vertical"-->
+<!--        android:weightSum="1">-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/dialog_message"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="0dp"-->
+<!--            android:layout_weight="1"-->
+<!--            android:text="这是一个很长的消息，它会自动扩展以适应内容。这是另一个例子，说明如何让文本视图自动扩展高度。"-->
+<!--            android:textSize="18sp"-->
+<!--            android:gravity="center"-->
+<!--            android:textColor="@android:color/black"/>-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:gravity="center"-->
+<!--            android:layout_weight="0"-->
+<!--            android:layout_marginTop="16dp">-->
+
+<!--            <Button-->
+<!--                android:id="@+id/button_cancel"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="取消"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:backgroundTint="@color/gary"-->
+<!--                android:layout_marginEnd="5dp"-->
+<!--                android:elevation="2dp"/>-->
+
+<!--            <Button-->
+<!--                android:id="@+id/button_confirm"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_weight="1"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginStart="5dp"-->
+<!--                android:text="确认"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:backgroundTint="@color/link"-->
+<!--                android:elevation="2dp"/>-->
+<!--        </LinearLayout>-->
+<!--    </LinearLayout>-->
+
+<!--</RelativeLayout>-->
+<!--    &lt;!&ndash;<?xml version="1.0" encoding="utf-8"?>&ndash;&gt;-->
+<!--    &lt;!&ndash;<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:layout_width="300dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:layout_height="400dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:background="@drawable/dialog_background"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:paddingTop="20dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:paddingHorizontal="20dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:paddingBottom="10dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;    android:id="@+id/dialog_layout"&ndash;&gt;-->
+<!--    &lt;!&ndash;    >&ndash;&gt;-->
+
+<!--    &lt;!&ndash;    <TextView&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:id="@+id/dialog_message"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_width="match_parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:text="Dialog Message"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:textSize="18sp"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:gravity="center"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:textColor="@android:color/black"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_marginBottom="16dp"/>&ndash;&gt;-->
+
+<!--    &lt;!&ndash;    <LinearLayout&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_width="match_parent"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:orientation="horizontal"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:gravity="center"&ndash;&gt;-->
+<!--    &lt;!&ndash;        android:layout_alignParentBottom="true">&ndash;&gt;-->
+
+<!--    &lt;!&ndash;        <Button&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:id="@+id/button_cancel"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_width="0dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_weight="1"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:text="取消"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:textColor="@android:color/white"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:backgroundTint="@color/gary"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_marginEnd="5dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:elevation="2dp"/>&ndash;&gt;-->
+
+<!--    &lt;!&ndash;        <Button&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:id="@+id/button_confirm"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_width="0dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_weight="1"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_height="wrap_content"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:layout_marginStart="5dp"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:text="确认"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:textColor="@android:color/white"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:backgroundTint="@color/link"&ndash;&gt;-->
+<!--    &lt;!&ndash;            android:elevation="2dp"/>&ndash;&gt;-->
+
+<!--    &lt;!&ndash;    </LinearLayout>&ndash;&gt;-->
+
+<!--    &lt;!&ndash;</RelativeLayout>&ndash;&gt;-->

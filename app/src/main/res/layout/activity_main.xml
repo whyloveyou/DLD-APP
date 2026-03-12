@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipe_refresh_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <fragment
+        android:id="@+id/nav_bar"
+        android:name="com.rarely.dld.util.NavigationFragment"
+        android:layout_width="match_parent"
+        android:layout_height="40dp" />
+    <RelativeLayout
+        android:id="@+id/screenshot_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+        <Button
+            android:id="@+id/movableButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="可移动按钮"
+            android:layout_marginEnd="0dp"
+            android:visibility="gone"
+            android:layout_marginTop="200dp"
+            android:background="@color/primary"
+            android:textColor="#FFFFFF" />
+        <ImageView
+            android:id="@+id/main_watermark_view"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:padding="10dp"
+            android:src="@drawable/nd"
+            android:visibility="gone"/>
+        <Button
+            android:id="@+id/btn_jb"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="60dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/link"
+            android:text="自动劫镖" />
+        <Button
+            android:id="@+id/btn_yjb"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="110dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/red"
+            android:text="添加云劫镖" />
+        <Button
+            android:id="@+id/btn_kkd"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="60dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/link"
+            android:text="开矿洞" />
+        <TextView
+            android:id="@+id/immortals_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="20dp"
+            android:visibility="gone"
+            android:layout_marginEnd="20dp"
+            android:text="" />
+        <Button
+            android:id="@+id/btn_jgg"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="60dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/red"
+            android:text="查看详情" />
+    </RelativeLayout>
+    <fragment
+        android:id="@+id/tools_bar"
+        android:name="com.rarely.dld.util.ToolsBarFragment"
+        android:layout_width="match_parent"
+        android:layout_height="50dp" />
+</LinearLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

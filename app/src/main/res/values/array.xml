@@ -1,0 +1,37 @@
+<resources>
+    <string-array name="first_title">
+        <item>神兵</item>
+        <item>神铠</item>
+        <item>神羽</item>
+        <item>神兽</item>
+        <item>神饰</item>
+        <item>神履</item>
+    </string-array>
+    <string-array name="second_title">
+        <item>神装</item>
+        <item>技能栏</item>
+    </string-array>
+    <string-array name="zj_first_title">
+        <item>投掷武器</item>
+        <item>小型武器</item>
+        <item>中型武器</item>
+        <item>大型武器</item>
+    </string-array>
+    <string-array name="zj_second_title">
+        <item>武器专精</item>
+        <item>武器拦</item>
+    </string-array>
+    <string-array name="level">
+        <item>30以下</item>
+        <item>40以下</item>
+        <item>50以下</item>
+        <item>60以下</item>
+        <item>70以下</item>
+        <item>80以下</item>
+        <item>90以下</item>
+        <item>100以下</item>
+        <item>110以下</item>
+        <item>120以下</item>
+        <item>无限制</item>
+    </string-array>
+</resources>

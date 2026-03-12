@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:textSize="16dp"
+            android:id="@+id/cookie_manager_num"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="TextView"/>
+        <TextView
+            android:textSize="16dp"
+            android:id="@+id/cookie_manager_qq"
+            android:layout_width="0dp"
+            android:layout_weight="4"
+            android:text="TextView"
+            android:layout_height="wrap_content"/>
+        <ImageButton
+            android:id="@+id/btn_top"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_arrow_upward"
+            android:background="@drawable/btn_top_selector"
+            android:scaleType="centerInside"
+            android:layout_marginStart="5dp"/>
+    </LinearLayout>
+</LinearLayout>

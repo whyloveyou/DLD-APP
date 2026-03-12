@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="text_view_default">#FF111111</color>
+    <color name="splendid">#FFFFA500</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="purple">#FF6600EE</color>
+    <color name="purple11">#116600EE</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFFFFF00</color>
+    <color name="yellow11">#11FFFF00</color>
+    <color name="green">#FF00FF00</color>
+    <color name="green11">#1100FF00</color>
+    <color name="primary">#FF1677FF</color>
+    <color name="title_ground">#F0F5FE</color>
+    <color name="link">#FF1677FF</color>
+    <color name="red">#FFFF0000</color>
+    <color name="red33">#33FF0000</color>
+    <color name="red66">#66FF0000</color>
+    <color name="gary">#FF757575</color>
+    <color name="backpack">#FFCA5627</color>
+    <color name="backpack_name">#FF502F48</color>
+    <color name="backpack_number">#FF001AF5</color>
+    <color name="backpack_border">#FFCEB394</color>
+<!--    <color name="weapon_god">#FFFFA500</color>-->
+    <color name="weapon_quench">#FFFF0000</color>
+    <color name="weapon_normal">#FF002EA6</color>
+    <color name="weapon_rare">#FF67B057</color>
+    <color name="backpack_background">#FFFBF5E5</color>
+    <color name="jin">#FFCD7F32</color>
+    <color name="transparent">#33FFFFFF</color>
+    <color name="divider_color">#E0E0E0</color>
+</resources>
